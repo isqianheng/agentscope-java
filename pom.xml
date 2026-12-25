@@ -66,6 +66,7 @@
         <module>agentscope-examples</module>
         <module>agentscope-dependencies-bom</module>
         <module>agentscope-distribution</module>
+        <module>qh</module>
     </modules>
 
     <description>AgentScope Java: Agent-Oriented Programming for Building LLM Applications</description>
